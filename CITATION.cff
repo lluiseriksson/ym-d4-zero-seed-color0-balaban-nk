@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formal proofs, please cite it as below."
+title: "ym-d4-zero-seed-color0-balaban-nk: Zero-Seed Certified 4D D4 Color-0 Decimation Breaking 1/pi^2 & Single-Scale Barriers, SU(6) Center Closure, IR-Attractive Q^OS Counterterm, and Nonlinear Balaban Newton-Kantorovich Stability"
+authors:
+  - family-names: Eriksson
+    given-names: Lluis
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+repository-code: "https://github.com/lluiseriksson/ym-d4-zero-seed-color0-balaban-nk"
